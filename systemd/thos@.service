@@ -1,0 +1,14 @@
+[Unit]
+Description=Thos Pool Zusatzdienst %i
+After=docker.service network-online.target
+Wants=docker.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/umbrel/pool-stats
+ExecStart=/usr/bin/python3 /home/umbrel/pool-stats/%i.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
