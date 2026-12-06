@@ -15,4 +15,4 @@ Dieses Repo ist eine Sammlung meiner Änderungen, keine fertige Installation.
 - `systemd/`: Vorlage für die Zusatzdienste
 
 ## Lizenz
-GPL-3.0, wie das Original.
+GPL-3.0
