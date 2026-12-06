@@ -11,7 +11,6 @@ Dieses Repo ist eine Sammlung meiner Änderungen, keine fertige Installation.
 - `ui/main.*.js`, `ui/index.html`: angepasste Oberfläche von Public Pool (Charts, Achsen)
 - `server/`: geänderte Dateien des Pool-Servers (Zählung abgelehnter Shares, Best-Difficulty-Aufzeichnung, Pool-Kennung)
 - `tools/collector.py`: Sammler (Port 8099) mit Statistik-Schnittstellen (`/total.json`, `/rejected.json`, `/wc5.json` u. a.)
-- `tools/hw.py`, `visitors.py`, `ddns.py`: Hilfsdienste (Systemdaten und Ping, anonymer Besucherzähler, Cloudflare-DDNS)
 - `scripts/`: Sicherung und Wiederherstellung
 - `systemd/`: Vorlage für die Zusatzdienste
 
