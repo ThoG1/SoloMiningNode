@@ -15,8 +15,5 @@ Dieses Repo ist eine Sammlung meiner Änderungen, keine fertige Installation.
 - `scripts/`: Sicherung und Wiederherstellung
 - `systemd/`: Vorlage für die Zusatzdienste
 
-Hinweis: Änderungen in den Docker-Containern gehen bei einem Neustart der App verloren und müssen neu eingespielt werden (`scripts/restore.sh`).
-Tokens, Datenbanken und IP-Adressen sind nicht enthalten.
-
 ## Lizenz
 GPL-3.0, wie das Original.
