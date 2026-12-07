@@ -17,6 +17,11 @@ Dieses Repo ist eine Sammlung meiner Änderungen, keine fertige Installation.
 ## Lizenz
 GPL-3.0
 
+SoloMiningNode.de ist ein Bitcoin SOLO Mining Pool
+
+Reward: 100%
+Fee:     0 %
+
 Verbindung für die Miner :
 
 Server:
@@ -28,5 +33,4 @@ Bitcoin-Adresse.Workername
 Passwort:
 x
 
-Reward: 100%
-Fee:     0 %
+
