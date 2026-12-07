@@ -19,9 +19,14 @@ GPL-3.0
 
 Verbindung für die Miner :
 
-Server:        stratum+tcp://stratum.solominingnode.de:2018
-Benutzername:  <Bitcoin-Adresse>.<Workername>
-Passwort:      x
+Server:
+stratum+tcp://stratum.solominingnode.de:2018
+
+Benutzername:
+Bitcoin-Adresse.Workername
+
+Passwort:
+x
 
 Reward: 100%
 Fee:     0 %
