@@ -1,5 +1,5 @@
 # SoloMiningNode Germany
-
+<img src="Screenshot%202026-12-07%20at%2017-27-25%20SoloMiningNode%20%E2%80%93%20Bitcoin%20Solo%20Mining%20Pool%20(100%20%25%20Auszahlung).png" width="700">
 Angepasste Oberfläche, Statistik und Zusätze für einen Bitcoin-Solo-Mining-Pool.
 Basis ist [Public Pool](https://github.com/benjamin-wilson/public-pool) (GPL-3.0) auf einem Umbrel-Node.
 Live: https://solominingnode.de
